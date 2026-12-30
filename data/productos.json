@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "nombre": "Teclado",
+        "precio": 25.5,
+        "stock": 4,
+        "activo": true
+    },
+    {
+        "id": 2,
+        "nombre": "Ratón",
+        "precio": 15.0,
+        "stock": 20,
+        "activo": true
+    },
+    {
+        "id": 3,
+        "nombre": "Monitor",
+        "precio": 180.0,
+        "stock": 5,
+        "activo": true
+    },
+    {
+        "id": 4,
+        "nombre": "polla grande de goma",
+        "precio": 15.58,
+        "stock": 10,
+        "activo": true
+    },
+    {
+        "id": 5,
+        "nombre": "Arandela 6''",
+        "precio": 0.42,
+        "stock": 1,
+        "activo": true
+    },
+    {
+        "id": 6,
+        "nombre": "Arandela 6''",
+        "precio": 0.42,
+        "stock": 1,
+        "activo": true
+    },
+    {
+        "id": 7,
+        "nombre": "Bobina 3-4",
+        "precio": 6.01,
+        "stock": 5,
+        "activo": true
+    }
+]
